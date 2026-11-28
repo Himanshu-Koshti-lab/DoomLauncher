@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "customUIlauncher"
+rootProject.name = "DoomLauncher"
 include(":app")

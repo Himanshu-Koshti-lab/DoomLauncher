@@ -1,6 +1,6 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Windows 8 "Metro" style: dark, flat, no action bar, edge-to-edge. -->
-    <style name="Theme.CustomUIlauncher" parent="Theme.MaterialComponents.NoActionBar">
+    <style name="Theme.DoomLauncher" parent="Theme.MaterialComponents.NoActionBar">
         <item name="colorPrimary">@color/metro_accent</item>
         <item name="colorPrimaryVariant">@color/metro_accent</item>
         <item name="colorOnPrimary">@color/white</item>
