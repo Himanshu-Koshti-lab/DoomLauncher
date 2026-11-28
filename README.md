@@ -1,6 +1,10 @@
-# customUIlauncher
+# DoomLauncher
 
 A Windows 8 / Metro-style home screen launcher for Android.
+
+> This repository was renamed from `customUIlauncher` to `DoomLauncher`. Old GitHub links
+> redirect here; update an existing clone with
+> `git remote set-url origin https://github.com/Himanshu-Koshti-lab/DoomLauncher.git`.
 
 <p>
   <img src="docs/screenshots/1.0.3-start.png" width="200" alt="Start screen with tiles, the to-do tile and the index bar on the right">
@@ -75,6 +79,13 @@ on Start's tiles together with it.
 - Android 14 (API 34) or newer
 - Android Studio with JDK 17+
 
+## Get the code
+
+```sh
+git clone https://github.com/Himanshu-Koshti-lab/DoomLauncher.git
+cd DoomLauncher
+```
+
 ## Build & run
 
 ```sh
@@ -91,7 +102,9 @@ the **circle button → Set as default**.
 |------|---------|
 | `LauncherActivity.java` | Home screen, header clock, menus, to-dos |
 | `StartAdapter.java` / `TileGridLayout.java` | Tile grid and app list rendering |
+| `AlphabetScrollBar.java` | Index bar on the right edge for jumping to a letter |
 | `TileZoomAnimator.java` | Per-tile zoom when launching apps and returning home |
 | `AppRepository.java` | Loads installed launchable apps |
+| `AppInfo.java` | Data for one installed app (label, component, user, icon) |
 | `LauncherStore.java` | Persists pins, to-dos and settings |
 | `IconColors.java` / `MetroColors.java` | Tile colours from app icons / fallback palette |
