@@ -13,6 +13,11 @@ A Windows 8 / Metro-style home screen launcher for Android.
   <img src="docs/screenshots/1.0.3-tiles-per-row.png" width="200" alt="Tiles per row drop-down with 2, 3 and 4 tiles; 4 is selected">
 </p>
 
+## What's new in 1.0.5
+
+- **Project renamed to DoomLauncher** – the GitHub repository, Gradle project and app theme
+  now use the DoomLauncher name. The app itself is unchanged; it updates 1.0.4 in place.
+
 ## What's new in 1.0.4
 
 - **Tablet layout** – on tablets the tiles-per-row drop-down offers 4 to 10 tiles (8 by default)
