@@ -13,6 +13,8 @@ A Windows 8 / Metro-style home screen launcher for Android.
   <img src="docs/screenshots/1.0.3-tiles-per-row.png" width="200" alt="Tiles per row drop-down with 2, 3 and 4 tiles; 4 is selected">
 </p>
 
+See all 4 screenshots on one page: [docs/screenshots.md](docs/screenshots.md).
+
 ## What's new in 1.0.5
 
 - **Project renamed to DoomLauncher** – the GitHub repository, Gradle project and app theme
